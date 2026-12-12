@@ -1,0 +1,40 @@
+ATOMKRIEG 1946 - LICENCE
+========================
+
+Copyright (c) 2026 Lauri and Endrico, the developers of Atomkrieg 1946.
+All rights reserved.
+
+This is a test version of the game. By installing or playing it you agree
+to the terms below.
+
+YOU MAY
+- Install and play the game on your own computers, for yourself.
+- Stream it, record it, and post videos and screenshots of it, monetised
+  too.
+
+YOU MAY NOT
+- Share, upload, sell, rent or give away the game, its installer, its
+  files, or your download key or link. Anyone who wants the game asks the
+  developers for a key of their own.
+- Take the models, pictures, sounds, music, voices or code out of the game
+  for any other use.
+- Change the game's files, or remove or get around anything in it that
+  checks your copy.
+
+OFFICIAL COPIES
+The game comes only from its own itch.io page, and it updates itself only
+through itch.io or its own UPDATE NOW. A copy from anywhere else is not
+allowed, and it may not be safe.
+
+PARTS MADE BY OTHERS
+The engine (Godot), the fonts and some models and other parts are under
+their own licences, listed in the "licenses" folder and in the game's
+credits. Nothing here takes away what those licences allow.
+
+NO WARRANTY
+The game is a test version and comes as it is, without any warranty. As
+far as the law allows, the developers are not liable for any damage that
+comes from using it.
+
+END
+This licence ends if you break its terms. Then delete your copy.
